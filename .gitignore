@@ -1,0 +1,20 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Datasets & large media (keep only small sample images/videos)
+datasets/
+data/images/
+data/labels/
+*.zip
+*.tar.gz
+*.mp4
+*.avi
+
+# Training logs & heavy weights (keep only your final best.pt / ncnn folder)
+runs/
+wandb/
+*.onnx

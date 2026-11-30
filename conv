@@ -1,0 +1,8 @@
+from ultralytics import YOLO
+
+model = YOLO("yolo26n.pt")
+# Export the model to TFLite format
+# The format="tflite" argument specifies the target format
+# The imgsz parameter can be used to set a specific input image size
+model.export(format="tflite", imgsz=640) # Use your desired image size
+
