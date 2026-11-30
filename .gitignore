@@ -13,6 +13,14 @@ data/labels/
 *.tar.gz
 *.mp4
 *.avi
+# Ignore all common picture formats
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.gif
+*.tiff
 
 # Training logs & heavy weights (keep only your final best.pt / ncnn folder)
 runs/
